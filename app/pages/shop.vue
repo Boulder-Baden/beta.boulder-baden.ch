@@ -1,5 +1,5 @@
 <template>
-  <h1>Shop</h1>
+  <h1>Gutscheine</h1>
 
   <div id="drp-booking" data-gift-card="true"></div>
 </template>
@@ -8,10 +8,10 @@
 definePageMeta({
   footer: true,
   order: 140,
-  title: "Shop",
+  title: "Gutscheine",
 });
 
-const name = "shop";
+const name = "Gutscheine";
 
 useHead({
   script: [
@@ -26,3 +26,11 @@ useHead({
   ],
 });
 </script>
+
+<style scoped>
+@media (max-width: 767px) {
+  h1 {
+    font-size: clamp(var(--font-size-h2), calc(35vw / 2), var(--font-size-h1));
+  }
+}
+</style>

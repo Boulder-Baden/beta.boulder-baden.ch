@@ -2,6 +2,16 @@
   <Logo class="hero" />
   <Navigation />
 
+  <section id="gutscheine">
+    <h2>Geschenkidee</h2>
+
+    <p>Noch kein passendes Geschenk für Weihnachten?</p>
+
+    <NuxtLink class="button" :to="{ name: 'shop' }">
+      zum Gutschein-Shop
+    </NuxtLink>
+  </section>
+
   <section id="oeffnungszeiten">
     <h2>Öffnungszeiten & Eintrittspreise</h2>
     <Oeffnungszeiten :items="openingTimes" :classes="$style" />
