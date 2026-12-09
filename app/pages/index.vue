@@ -1,5 +1,10 @@
 <template>
   <Logo class="hero" />
+
+  <NuxtLink id="prominent" class="button" :to="{ name: 'shop' }">
+    Gutschein-Shop
+  </NuxtLink>
+
   <Navigation />
 
   <section id="gutscheine">
@@ -134,6 +139,35 @@ p {
   font-size: var(--font-size-h4);
   margin-top: var(--font-size-h4);
   margin-bottom: var(--font-size-h4);
+}
+
+#prominent {
+  font-family: "ABCCamera";
+  background: var(--color-base);
+  border-radius: 36px;
+}
+
+#prominent:active {
+  color: var(--color-base);
+  background: var(--color-text);
+}
+
+@media (max-width: 767px) {
+  #prominent {
+    position: absolute;
+    top: 25px;
+    right: 50px;
+    width: 175px;
+  }
+}
+
+@media (min-width: 768px) {
+  #prominent {
+    position: absolute;
+    top: 75px;
+    right: 50px;
+    width: 175px;
+  }
 }
 </style>
 
